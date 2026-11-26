@@ -1,9 +1,13 @@
 
-import React from 'react';
+import React, { useState } from 'react';
 import { GENERAL_EMAIL, VERWALTUNG_EMAIL } from '../constants';
-import { Mail, MapPin, Users, Trophy, Heart, Download } from 'lucide-react';
+import { SATZUNG_PDF_URL, SATZUNG_STAND } from '../satzung';
+import SatzungModal from '../components/SatzungModal';
+import { Mail, MapPin, Users, Trophy, Heart, Download, BookOpen } from 'lucide-react';
 
 const Verein: React.FC = () => {
+  const [satzungOpen, setSatzungOpen] = useState(false);
+
   return (
     <main>
       {/* Hero */}
@@ -144,21 +148,31 @@ const Verein: React.FC = () => {
                 Alle Regelungen zu Mitgliedschaft, Organen, Abteilungen und Vereinsführung – zum Nachlesen und Herunterladen.
               </p>
             </div>
-            <div className="flex flex-col items-start md:items-center gap-3">
-              <a
-                href="/documents/SV_Heslach-Satzung.pdf"
-                download
+            <div className="flex flex-col items-stretch gap-3">
+              <button
+                type="button"
+                onClick={() => setSatzungOpen(true)}
+                aria-haspopup="dialog"
                 className="inline-flex items-center justify-center gap-2 bg-black text-white px-10 py-4 font-black uppercase text-sm tracking-widest hover:bg-red-600 transition-colors whitespace-nowrap"
               >
-                <Download size={18} /> Satzung herunterladen
+                <BookOpen size={18} /> Satzung lesen
+              </button>
+              <a
+                href={SATZUNG_PDF_URL}
+                download
+                className="inline-flex items-center justify-center gap-2 border-2 border-black text-black px-10 py-[14px] font-black uppercase text-sm tracking-widest hover:bg-black hover:text-white transition-colors whitespace-nowrap"
+              >
+                <Download size={18} /> Als PDF herunterladen
               </a>
-              <span className="text-xs text-stone-400 uppercase tracking-widest" style={{ fontFamily: 'Inter, sans-serif' }}>
-                PDF · Fassung vom 10.06.2011
+              <span className="text-xs text-stone-400 uppercase tracking-widest text-center" style={{ fontFamily: 'Inter, sans-serif' }}>
+                Fassung vom {SATZUNG_STAND}
               </span>
             </div>
           </div>
         </div>
       </section>
+
+      {satzungOpen && <SatzungModal onClose={() => setSatzungOpen(false)} />}
 
       {/* Contact Info */}
       <section className="py-20 bg-black text-white">
