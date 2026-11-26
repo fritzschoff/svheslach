@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { GENERAL_EMAIL, VERWALTUNG_EMAIL } from '../constants';
-import { Mail, MapPin, Users, Trophy, Heart } from 'lucide-react';
+import { Mail, MapPin, Users, Trophy, Heart, Download } from 'lucide-react';
 
 const Verein: React.FC = () => {
   return (
@@ -127,6 +127,35 @@ const Verein: React.FC = () => {
                 <p className="text-stone-500 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>{item.text}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Satzung */}
+      <section id="satzung" className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] gap-8 md:gap-12 items-center border-l-4 border-red-600 pl-6 md:pl-10">
+            <div>
+              <div className="inline-flex items-center gap-2 mb-6 bg-black text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
+                Satzung
+              </div>
+              <h2 className="text-3xl font-black uppercase tracking-tighter mb-4">Die Satzung des SV Heslach e.V.</h2>
+              <p className="text-stone-600 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
+                Alle Regelungen zu Mitgliedschaft, Organen, Abteilungen und Vereinsführung – zum Nachlesen und Herunterladen.
+              </p>
+            </div>
+            <div className="flex flex-col items-start md:items-center gap-3">
+              <a
+                href="/documents/SV_Heslach-Satzung.pdf"
+                download
+                className="inline-flex items-center justify-center gap-2 bg-black text-white px-10 py-4 font-black uppercase text-sm tracking-widest hover:bg-red-600 transition-colors whitespace-nowrap"
+              >
+                <Download size={18} /> Satzung herunterladen
+              </a>
+              <span className="text-xs text-stone-400 uppercase tracking-widest" style={{ fontFamily: 'Inter, sans-serif' }}>
+                PDF · Fassung vom 10.06.2011
+              </span>
+            </div>
           </div>
         </div>
       </section>
