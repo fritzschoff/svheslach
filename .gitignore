@@ -27,3 +27,4 @@ server-backup/
 .claude/credentials.md
 .playwright-mcp/
 .claude/settings.local.json
+.claude/skills/deploy/
