@@ -40,6 +40,7 @@ const ScrollToTopAndTitle: React.FC = () => {
     } else {
       document.title = PAGE_TITLES[pathname] || 'SV Heslach 1926 e.V.';
     }
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `https://svheslach.de${pathname}`);
   }, [pathname]);
   return null;
 };
