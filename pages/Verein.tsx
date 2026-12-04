@@ -25,44 +25,24 @@ const Verein: React.FC = () => {
 
       {/* History */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-              <div className="inline-flex items-center gap-2 mb-6 bg-red-600 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
-                Seit 1926
-              </div>
-              <h2 className="text-4xl font-black uppercase tracking-tighter mb-6">Ein Jahrhundert Sportgeschichte</h2>
-              <p className="text-stone-600 text-lg leading-relaxed mb-6" style={{ fontFamily: 'Inter, sans-serif' }}>
-                Gegründet im Jahr 1926, blickt der SV Heslach auf eine fast hundertjährige Geschichte zurück.
-                Was als kleiner Sportverein im Süden von Stuttgart begann, ist heute ein vielfältiger Breitensportverein
-                mit 10 Abteilungen und Hunderten von aktiven Mitgliedern.
-              </p>
-              <p className="text-stone-500 leading-relaxed mb-6" style={{ fontFamily: 'Inter, sans-serif' }}>
-                Unser Vereinsgelände liegt in der Rotenwaldstraße 373 am Rande des Heslacher Waldes und bietet
-                optimale Bedingungen für Sport, Gemeinschaft und Erholung. Im Jahr 2026 feiern
-                wir stolz unser 100-jähriges Bestehen am 20.06.2026.
-              </p>
-              <p className="text-stone-500 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
-                Der SV Heslach steht für Tradition, Gemeinschaft und die Freude an Bewegung.
-                Ob jung oder alt, Anfänger oder Fortgeschrittene – bei uns findet jeder seinen Platz.
-              </p>
-            </div>
-            <div className="bg-red-600 p-12 text-white">
-              <div className="text-8xl font-black mb-4">100</div>
-              <div className="text-2xl font-bold uppercase tracking-widest mb-6">Jahre SV Heslach</div>
-              <div className="h-1 w-16 bg-white mb-6"></div>
-              <p className="text-white/80 leading-relaxed mb-6" style={{ fontFamily: 'Inter, sans-serif' }}>
-                1926 – 2026. Ein Jahrhundert voller Sportgeist, Zusammenhalt und
-                unvergesslicher Momente. Feier mit uns am 20.06.2026!
-              </p>
-              <a
-                href="/mitgliedschaft"
-                className="inline-block bg-white text-red-600 px-8 py-3 font-bold uppercase tracking-widest text-xs hover:bg-black hover:text-white transition-all"
-              >
-                Feier mit uns am 20.06.2026
-              </a>
-            </div>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="inline-flex items-center gap-2 mb-6 bg-red-600 text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest">
+            Seit 1926
           </div>
+          <h2 className="text-4xl font-black uppercase tracking-tighter mb-6">Ein Jahrhundert Sportgeschichte</h2>
+          <p className="text-stone-600 text-lg leading-relaxed mb-6" style={{ fontFamily: 'Inter, sans-serif' }}>
+            Gegründet im Jahr 1926, blickt der SV Heslach auf eine hundertjährige Geschichte zurück.
+            Was als kleiner Sportverein im Süden von Stuttgart begann, ist heute ein vielfältiger Breitensportverein
+            mit 10 Abteilungen und Hunderten von aktiven Mitgliedern.
+          </p>
+          <p className="text-stone-500 leading-relaxed mb-6" style={{ fontFamily: 'Inter, sans-serif' }}>
+            Unser Vereinsgelände liegt in der Rotenwaldstraße 373 am Rande des Heslacher Waldes und bietet
+            optimale Bedingungen für Sport, Gemeinschaft und Erholung.
+          </p>
+          <p className="text-stone-500 leading-relaxed" style={{ fontFamily: 'Inter, sans-serif' }}>
+            Der SV Heslach steht für Tradition, Gemeinschaft und die Freude an Bewegung.
+            Ob jung oder alt, Anfänger oder Fortgeschrittene – bei uns findet jeder seinen Platz.
+          </p>
         </div>
       </section>
 

@@ -195,7 +195,7 @@ export const NEWS: NewsItem[] = [
     id: 1,
     date: '15.05.2026',
     title: '100 Jahre Jubiläumsfeier',
-    excerpt: 'Wir feiern unser großes Jubiläum am 20.06.2026 auf dem Vereinsgelände. Alle Mitglieder sind herzlich eingeladen.',
+    excerpt: 'Am 20.06.2026 haben wir unser großes Jubiläum auf dem Vereinsgelände gefeiert.',
     category: 'Verein'
   },
   {
